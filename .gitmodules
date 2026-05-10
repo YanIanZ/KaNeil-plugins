@@ -2,10 +2,10 @@
 	path = pelican-fontawesome
 	url = https://github.com/kura/pelican-fontawesome.git
 [submodule "pelican_youtube"]
-	path = pelican_youtube
+	path = kaneil_youtube
 	url = https://github.com/kura/pelican_youtube.git
 [submodule "pelican_vimeo"]
-	path = pelican_vimeo
+	path = kaneil_vimeo
 	url = https://github.com/kura/pelican_vimeo.git
 [submodule "cjk-auto-spacing"]
 	path = cjk-auto-spacing
@@ -14,7 +14,7 @@
 	path = kaneil-gist
 	url = https://github.com/streeter/pelican-gist.git
 [submodule "pelicanfly"]
-	path = pelicanfly
+	path = kaneilfly
 	url = https://github.com/bmcorser/pelicanfly.git
 [submodule "pelican-flickr"]
 	path = kaneil-flickr
@@ -29,7 +29,7 @@
 	path = kaneil-githubprojects
 	url = https://github.com/kura/pelican-githubprojects.git
 [submodule "pelicanthemes-generator"]
-	path = pelicanthemes-generator
+	path = kaneilthemes-generator
 	url = https://github.com/badele/pelicanthemes-generator
 [submodule "pelican-page-order"]
 	path = kaneil-page-order
@@ -71,7 +71,7 @@
 	path = multimarkdown_reader
 	url = https://github.com/dames57/multimarkdown_reader.git
 [submodule "pelican_javascript"]
-	path = pelican_javascript
+	path = kaneil_javascript
 	url = https://github.com/mortada/pelican_javascript.git
 [submodule "loadcsv"]
 	path = loadcsv
@@ -134,7 +134,7 @@
 	path = kaneil-ert
 	url = https://github.com/nogaems/pelican-ert.git
 [submodule "pelican_meetup_info"]
-	path = pelican_meetup_info
+	path = kaneil_meetup_info
 	url = https://github.com/tylerdave/pelican-meetup-info.git
 [submodule "similar_posts"]
 	path = similar_posts
