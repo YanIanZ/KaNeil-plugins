@@ -11,13 +11,13 @@
 	path = cjk-auto-spacing
 	url = https://github.com/yuex/cjk-auto-spacing.git
 [submodule "pelican-gist"]
-	path = pelican-gist
+	path = kaneil-gist
 	url = https://github.com/streeter/pelican-gist.git
 [submodule "pelicanfly"]
 	path = pelicanfly
 	url = https://github.com/bmcorser/pelicanfly.git
 [submodule "pelican-flickr"]
-	path = pelican-flickr
+	path = kaneil-flickr
 	url = https://github.com/La0/pelican-flickr.git
 [submodule "better_code_samples"]
 	path = better_code_samples
@@ -26,22 +26,22 @@
 	path = pin_to_top
 	url = https://github.com/Shaked/pin_to_top.git
 [submodule "pelican-githubprojects"]
-	path = pelican-githubprojects
+	path = kaneil-githubprojects
 	url = https://github.com/kura/pelican-githubprojects.git
 [submodule "pelicanthemes-generator"]
 	path = pelicanthemes-generator
 	url = https://github.com/badele/pelicanthemes-generator
 [submodule "pelican-page-order"]
-	path = pelican-page-order
+	path = kaneil-page-order
 	url = https://github.com/akhayyat/pelican-page-order.git
 [submodule "pelican-page-hierarchy"]
-	path = pelican-page-hierarchy
+	path = kaneil-page-hierarchy
 	url = https://github.com/akhayyat/pelican-page-hierarchy.git
 [submodule "multi_neighbors"]
 	path = multi_neighbors
 	url = https://github.com/davidlesieur/multi_neighbors.git
 [submodule "pelican-langcategory"]
-	path = pelican-langcategory
+	path = kaneil-langcategory
 	url = https://github.com/CNBorn/pelican-langcategory.git
 [submodule "pandoc_reader"]
 	path = pandoc_reader
@@ -53,19 +53,19 @@
 	path = panorama
 	url = https://github.com/romainx/panorama.git
 [submodule "pelican-genealogy"]
-	path = pelican-genealogy
+	path = kaneil-genealogy
 	url = https://github.com/zappala/pelican-genealogy
 [submodule "image_process"]
 	path = image_process
 	url = https://github.com/whiskyechobravo/image_process
 [submodule "pelican-open_graph"]
-	path = pelican-open_graph
+	path = kaneil-open_graph
 	url = https://github.com/whiskyechobravo/pelican-open_graph.git
 [submodule "replacer"]
 	path = replacer
 	url = https://github.com/narusemotoki/replacer
 [submodule "pelican-toc"]
-	path = pelican-toc
+	path = kaneil-toc
 	url = https://github.com/ingwinlu/pelican-toc
 [submodule "multimarkdown_reader"]
 	path = multimarkdown_reader
@@ -83,7 +83,7 @@
 	path = pdf-img
 	url = https://github.com/cmacmackin/pdf-img.git
 [submodule "pelican-cite"]
-	path = pelican-cite
+	path = kaneil-cite
 	url = https://github.com/cmacmackin/pelican-cite.git
 [submodule "figure-ref"]
 	path = figure-ref
@@ -107,7 +107,7 @@
 	path = post_revision
 	url = https://github.com/jhshi/pelican.plugins.post_revision
 [submodule "linkclass"]
-	path = pelican-linkclass
+	path = kaneil-linkclass
 	url = https://github.com/rlaboiss/pelican-linkclass
 [submodule "just_table"]
 	path = just_table
@@ -116,22 +116,22 @@
 	path = ace_editor
 	url = https://github.com/mothsART/ace_editor.git
 [submodule "mboxreader"]
-	path = pelican-mboxreader
+	path = kaneil-mboxreader
 	url = https://github.com/TC01/pelican-mboxreader
 [submodule "pelican-version"]
-	path = pelican-version
+	path = kaneil-version
 	url = https://github.com/Shaked/pelican-version
 [submodule "lightbox"]
 	path = lightbox
 	url = https://github.com/kura/lightbox
 [submodule "pelican-ipynb"]
-	path = pelican-ipynb
+	path = kaneil-ipynb
 	url = https://github.com/danielfrg/pelican-ipynb
 [submodule "deadlinks"]
 	path = deadlinks
 	url = https://github.com/silentlamb/pelican-deadlinks.git
 [submodule "pelican-ert"]
-	path = pelican-ert
+	path = kaneil-ert
 	url = https://github.com/nogaems/pelican-ert.git
 [submodule "pelican_meetup_info"]
 	path = pelican_meetup_info
